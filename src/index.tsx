@@ -6,6 +6,8 @@ import './custom.css';
 const root = createRoot(document.getElementById('root') as HTMLElement);
 root.render(
     <React.StrictMode>
-        <App />
+        <App /><CpmPanel />
     </React.StrictMode>
 );
+import CpmPanel from './CpmPanel';
+ 
